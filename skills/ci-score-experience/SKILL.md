@@ -7,7 +7,7 @@ category: Commercial intelligence: Experience
 tags: [commercial-intelligence, experience]
 ---
 
-**Needs the engine:** No. Works in any Claude with the person's own information.
+**Needs the engine:** No, but it is better with it. Without it, work the numbers out yourself, show the working and label them as estimates. With the open-source engine (https://github.com/Leret7777/commercial-intelligence-engine) set up, the numbers come from it and are exact.
 
 # Score experience from facts
 
@@ -35,6 +35,10 @@ Experience replaces churn as the thing to watch. Churn is what an account's amou
 ## Give back
 
 The score, the three group scores with reasons, product versus customer experience, and the facts behind any drop.
+
+## With the engine (version 1.1)
+
+The engine scores every customer. Use `get_experience` on the live service, or the `experience` block in the engine's JSON result. Each customer has `experience_score`, a score per group in `groups` with the reason, `status` and `cause`. Groups with no data are left out rather than guessed. Repeat the scores as given; the weights are settings until the outcomes record can set them.
 
 ## Ground rules
 
