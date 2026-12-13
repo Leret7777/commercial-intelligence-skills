@@ -23,7 +23,7 @@ There are two sets:
 
 - **43 of the engine skills work without it.** Add the skill, give your agent your
   own information (a spreadsheet, a target, a website), and it follows the method.
-  14 of these are better with the engine: without it the numbers are estimates,
+  16 of these are better with the engine: without it the numbers are estimates,
   with it they are exact.
 - **6 need the engine**, because they are about running or building it. Each says so
   at the top and links to the engine repo.
@@ -104,10 +104,10 @@ Every engine skill follows the same ground rules:
 | [`ci-spot-situation-change`](skills/ci-spot-situation-change/SKILL.md) | Use when an account's circumstances may have changed (funding, a move, a new market, a new team, a launch), so the business can offer what fits the new situation before a competitor does. | No |
 | [`ci-unserved-positioning-to-build`](skills/ci-unserved-positioning-to-build/SKILL.md) | Use when customers or prospects keep heading toward something the business doesn't offer, to turn that pattern into a recommendation for what to build, partner on or offer next. | No |
 | **6. Experience** | | |
-| [`ci-score-experience`](skills/ci-score-experience/SKILL.md) | Use when measuring how an account's experience is going, from facts about value received, delivery and service, and the relationship, instead of surveys. | No |
+| [`ci-score-experience`](skills/ci-score-experience/SKILL.md) | Use when measuring how an account's experience is going, from facts about value received, delivery and service, and the relationship, instead of surveys. | No, better with it |
 | [`ci-slide-or-break`](skills/ci-slide-or-break/SKILL.md) | Use when an account's experience is falling, to tell a slow slide from a sudden break, because each needs a different response. | No, better with it |
 | [`ci-price-experience`](skills/ci-price-experience/SKILL.md) | Use when putting a money value on an account's experience: the revenue already earned, what it would likely bring at its old experience level, and what lifting it back is worth against the target. | No |
-| [`ci-rank-concentrated-risk`](skills/ci-rank-concentrated-risk/SKILL.md) | Use when deciding which at-risk accounts matter most, by ranking them on how much revenue their falling experience puts at risk against the target instead of averaging across all accounts. | No |
+| [`ci-rank-concentrated-risk`](skills/ci-rank-concentrated-risk/SKILL.md) | Use when deciding which at-risk accounts matter most, by ranking them on how much revenue their falling experience puts at risk against the target instead of averaging across all accounts. | No, better with it |
 | [`ci-handle-leaving-customer`](skills/ci-handle-leaving-customer/SKILL.md) | Use when a customer cancels or says they are leaving, to tell a pause from a real exit and respond without buying them back with price. | No, better with it |
 | **7. Action** | | |
 | [`ci-ask-why`](skills/ci-ask-why/SKILL.md) | Use whenever the accounts don't add up to the revenue target, to give each gap a reason before recommending anything. | No |
