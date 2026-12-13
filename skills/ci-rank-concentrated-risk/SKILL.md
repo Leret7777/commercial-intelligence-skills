@@ -7,7 +7,7 @@ category: Commercial intelligence: Experience
 tags: [commercial-intelligence, experience]
 ---
 
-**Needs the engine:** No. Works in any Claude with the person's own information.
+**Needs the engine:** No, but it is better with it. Without it, work the numbers out yourself, show the working and label them as estimates. With the open-source engine (https://github.com/Leret7777/commercial-intelligence-engine) set up, the numbers come from it and are exact.
 
 # Rank risk by where it is concentrated
 
@@ -23,6 +23,10 @@ An average across all accounts hides a few large ones going wrong. In a business
 ## Give back
 
 The ranked list (account, amount, share of the target, chance, revenue at risk, reason) and the total at risk. Put any single account that is more than a tenth of the target at the top, whatever its chance.
+
+## With the engine (version 1.1)
+
+The engine's `experience.at_risk` list is already ranked by `revenue_at_risk_gbp` (annual value × chance of losing it), with `share_of_target` for each account. `experience.concentrated_accounts` lists every customer worth a tenth of the target or more. `already_left_out_of_expected` marks clients whose loss is already taken out of the expected revenue, so they aren't counted twice.
 
 ## Ground rules
 

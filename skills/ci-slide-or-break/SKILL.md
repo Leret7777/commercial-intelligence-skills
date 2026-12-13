@@ -29,9 +29,9 @@ tags: [commercial-intelligence, experience]
 
 Slide or break, the evidence, the cause if known, the response, and the revenue at stake.
 
-## With the engine
+## With the engine (version 1.1)
 
-The engine catches one kind of break today: a recurring customer saying they are leaving ("notice to end", "not renewing" and similar). It lists them in `standing.recurring_leaving` and leaves them out of the expected revenue.
+The engine labels every customer `healthy`, `slow slide`, `sudden break` or `not enough data`, with the cause. A sudden break is a customer, or a contact at a customer company, saying they are leaving. A slide is an experience score at or below 6, or a customer of three months or more who pays but hasn't engaged or replied in the last three months. Use `get_experience`, optionally with a status filter.
 
 ## Ground rules
 
