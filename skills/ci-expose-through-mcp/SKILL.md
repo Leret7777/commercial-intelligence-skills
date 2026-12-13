@@ -2,7 +2,7 @@
 name: ci-expose-through-mcp
 title: Expose the engine through MCP
 description: |
-  Use when making the commercial intelligence engine available to AI agents through an MCP server, so agents can ask it questions instead of reading files.
+  Use when running the commercial intelligence engine as an MCP server agents can call, connecting an agent to it, or adding a new action to it.
 category: Commercial intelligence: Running and building the engine
 tags: [commercial-intelligence, running-and-building]
 ---
@@ -11,28 +11,38 @@ tags: [commercial-intelligence, running-and-building]
 
 # Expose the engine through MCP
 
-An MCP server is a small program that gives AI assistants a set of tools they can call. It is how the engine serves machines. The engine repo doesn't include one yet; this skill is the plan for building and running it.
+An MCP server is a small program that gives AI assistants a set of tools they can call. It is how the engine serves machines. The engine repo includes one: `ci_engine/server.py`.
 
-## The tools to offer
+## The actions it offers
 
-| Tool | What it returns |
+All read-only. Every call needs the access key, sent as `Authorization: Bearer <key>`.
+
+| Action | What it returns |
 | --- | --- |
-| `run_reality_check` | The full result for a data folder and target |
-| `get_basket` | Accounts at a given stage, with evidence |
-| `get_account` | One account: stage, amount, confidence, experience, evidence |
-| `get_actions` | The next best actions, highest value first |
+| `run_reality_check` | The full result and a plain message: verdict, gap, route mix, leaving customers, basket by stage |
+| `judge_ambition` | The verdict with the numbers behind it, and the assumptions |
+| `plan_routes` | Every route, the mix from tested routes, what is left, untested routes that could fill it |
+| `data_quality` | What the engine had to fix in the data, and out-of-date stage labels |
+| `get_basket` | Accounts, optionally one stage, largest payers first |
+| `get_account` | One account: stage, feeling, what it paid, pause or exit, linked company |
 
-## Steps
+## Run it
 
-1. Build the server so each tool calls the engine's code. Calculations stay in the engine; the server never works out numbers itself.
-2. Make every answer carry its evidence and sources, so an agent can explain it to a person.
-3. Make the tools read-only by default. Anything that changes data needs a person's approval.
-4. Run it on Google Cloud (Cloud Run) behind an access key. It only runs when called.
-5. Update the other skills so that, where the MCP server is available, agents call it for the numbers.
+- **On your own computer:** `pip install -r requirements.txt`, then `CI_DATA=<data folder> CI_SOURCE=<mapping file> CI_API_KEY=<a key> python3 -m ci_engine.server`. It listens at `http://localhost:8080/mcp`.
+- **On Google Cloud:** `bash deploy/deploy_service.sh` in Cloud Shell. It prints the address (ending in `/mcp`) and the access key.
+- **Check it:** `python3 tests/check_server.py`.
+
+## Adding an action
+
+1. Add a function to `ci_engine/server.py` with the `@server.tool` decorator. It must call the engine's code; the server never works out numbers itself.
+2. Make the answer carry its evidence, so an agent can explain it to a person.
+3. Keep it read-only. Anything that would change data needs a person's approval.
+4. Add a check for it in `tests/check_server.py`, and run `verify.py`.
+5. Update the skills that should now call it for their numbers.
 
 ## Give back
 
-The tool list, where it runs, how agents connect, and a test call with its answer.
+The address, how agents connect, and a test call with its answer.
 
 Engine repo: https://github.com/Leret7777/commercial-intelligence-engine
 

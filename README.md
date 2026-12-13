@@ -126,7 +126,7 @@ Every engine skill follows the same ground rules:
 | [`ci-check-code-change`](skills/ci-check-code-change/SKILL.md) | Use before accepting any change to the commercial intelligence engine's code, to make sure nothing that used to work has broken. | Yes |
 | [`ci-synthetic-scenario`](skills/ci-synthetic-scenario/SKILL.md) | Use when a new situation needs testing in the commercial intelligence engine: add it to the synthetic data as a planted case with a known right answer. | Yes |
 | [`ci-deploy-on-gcp`](skills/ci-deploy-on-gcp/SKILL.md) | Use when putting the commercial intelligence engine on Google Cloud as a scheduled job that reads data from a private bucket and emails the result, or when updating that deployment. | Yes |
-| [`ci-expose-through-mcp`](skills/ci-expose-through-mcp/SKILL.md) | Use when making the commercial intelligence engine available to AI agents through an MCP server, so agents can ask it questions instead of reading files. | Yes |
+| [`ci-expose-through-mcp`](skills/ci-expose-through-mcp/SKILL.md) | Use when running the commercial intelligence engine as an MCP server agents can call, connecting an agent to it, or adding a new action to it. | Yes |
 | **11. Selling the engine** | | |
 | [`ci-demo-or-link`](skills/ci-demo-or-link/SKILL.md) | Use when deciding, from how people engage with your content, who should get a personal demo of the commercial intelligence engine and who should just get the free GitHub link. | No |
 | [`ci-two-path-offer`](skills/ci-two-path-offer/SKILL.md) | Use in a sales conversation about the commercial intelligence engine, to offer two paths instead of fixed tiers: done for you at a named price, or do it yourself. | No |
