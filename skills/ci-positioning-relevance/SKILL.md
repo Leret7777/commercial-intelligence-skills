@@ -1,0 +1,39 @@
+---
+name: ci-positioning-relevance
+title: Positioning relevance
+description: |
+  Use when comparing the business's positioning with each account's, to find who is heading the same way, who is drifting apart, and where the business is heading somewhere its customers aren't.
+category: Commercial intelligence: Positioning
+tags: [commercial-intelligence, positioning]
+---
+
+**Needs the engine:** No. Works in any Claude with the person's own information.
+
+# Positioning relevance
+
+Puts the business's positioning beside each account's and says how relevant they are to each other, and which way that is moving.
+
+## Needs
+
+The business's positioning (**ci-read-own-positioning**) and each account's (**ci-read-account-positioning**).
+
+## Steps
+
+1. **For each account, rate relevance:**
+   - Strong: what they are heading toward is what the business sells or is moving toward.
+   - Partial: some overlap.
+   - None: no meaningful overlap.
+2. **Mark the direction:** converging (moving closer), steady, or drifting apart (used to overlap, now less).
+3. **Look across the whole basket for the business-level gap:** where many accounts are heading one way and the business's own attention is going another. Example: 50 people at deep tech companies engage with one topic, while the creator spends under a tenth of their own attention on it.
+4. Put the accounts with strong relevance and high amounts at the top.
+
+## Give back
+
+A table of accounts (relevance, direction, amount), plus the business-level gap in one or two sentences. Then pass the findings to **ci-cost-of-acting-on-positioning** to decide what to do.
+
+## Ground rules
+
+- Start from the revenue target. Judge every finding by what it means for that number.
+- Never invent a number. Use the person's figures or the engine's. Label anything you estimate, and show how you got it.
+- Use plain words. Explain any term the person may not know.
+- End with an action: what to do, why, what it is worth against the target, and the evidence behind it.
