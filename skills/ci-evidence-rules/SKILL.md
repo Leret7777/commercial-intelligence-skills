@@ -7,7 +7,7 @@ category: Commercial intelligence: Basket and evidence
 tags: [commercial-intelligence, basket-and-evidence]
 ---
 
-**Needs the engine:** No. Works in any Claude with the person's own information.
+**Needs the engine:** No, but it is better with it. Without it, work the numbers out yourself, show the working and label them as estimates. With the open-source engine (https://github.com/Leret7777/commercial-intelligence-engine) set up, the numbers come from it and are exact.
 
 # Evidence rules
 
@@ -25,6 +25,10 @@ How evidence about an account is combined. Follow these whenever an account has 
 ## Give back
 
 For each account: the amount, the confidence level, the evidence list (fact, source, date), any conflicts, and any separate sales listed on their own lines.
+
+## With the engine (version 2)
+
+`get_account` returns the account's one amount per offer, each with its confidence and every piece of evidence behind it. Agreeing evidence raises confidence; disagreeing evidence is flagged; a person's push toward a purchase shows as evidence for their company.
 
 ## Ground rules
 

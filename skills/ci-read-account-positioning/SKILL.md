@@ -7,7 +7,7 @@ category: Commercial intelligence: Positioning
 tags: [commercial-intelligence, positioning]
 ---
 
-**Needs the engine:** No. Works in any Claude with the person's own information.
+**Needs the engine:** No, but it is better with it. Without it, work the numbers out yourself, show the working and label them as estimates. With the open-source engine (https://github.com/Leret7777/commercial-intelligence-engine) set up, the numbers come from it and are exact.
 
 # Read an account's positioning
 
@@ -28,6 +28,10 @@ Their website and product pages, job posts, funding news, filings, adverts, pres
 ## Give back
 
 The one-sentence positioning, the evidence, the direction of travel, and what they are likely to buy next.
+
+## With the engine (version 2)
+
+`get_account` returns the account's positioning: what its actions are mostly about, what it is moving toward, and how relevant it is to the business. A company's reading includes its people and agents.
 
 ## Ground rules
 

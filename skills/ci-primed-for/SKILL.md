@@ -7,7 +7,7 @@ category: Commercial intelligence: Action
 tags: [commercial-intelligence, action]
 ---
 
-**Needs the engine:** No. Works in any Claude with the person's own information.
+**Needs the engine:** No, but it is better with it. Without it, work the numbers out yourself, show the working and label them as estimates. With the open-source engine (https://github.com/Leret7777/commercial-intelligence-engine) set up, the numbers come from it and are exact.
 
 # Primed for
 
@@ -34,6 +34,10 @@ Labels each account with what it is ready for, so the business knows who it can 
 ## Give back
 
 Each account with its labels, the evidence for each, and the action. Then counts per label.
+
+## With the engine (version 2)
+
+`get_accounts` with `primed_for` returns the accounts the engine has labelled, each with the evidence behind the label. The engine labels from behaviour and experience only, and contacts at a customer company carry the company's labels.
 
 ## Ground rules
 

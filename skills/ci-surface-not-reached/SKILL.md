@@ -7,7 +7,7 @@ category: Commercial intelligence: Basket and evidence
 tags: [commercial-intelligence, basket-and-evidence]
 ---
 
-**Needs the engine:** No. Works in any Claude with the person's own information.
+**Needs the engine:** No, but it is better with it. Without it, work the numbers out yourself, show the working and label them as estimates. With the open-source engine (https://github.com/Leret7777/commercial-intelligence-engine) set up, the numbers come from it and are exact.
 
 # Surface the not yet reached
 
@@ -25,6 +25,10 @@ Selling starts at the audience. This finds accounts that fit but have never seen
 ## Give back
 
 The description of the best accounts, the lookalike list with the reason each fits, warm routes found, and the plan for bringing each group into the audience.
+
+## With the engine (version 2)
+
+`get_accounts` with `primed_for` set to `acquire` includes accounts not yet reached that look like the paying ones, and `get_gaps` shows whether the basket is too small for the target.
 
 ## Ground rules
 
