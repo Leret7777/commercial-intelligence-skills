@@ -7,7 +7,7 @@ category: Commercial intelligence: Positioning
 tags: [commercial-intelligence, positioning]
 ---
 
-**Needs the engine:** No. Works in any Claude with the person's own information.
+**Needs the engine:** No, but it is better with it. Without it, work the numbers out yourself, show the working and label them as estimates. With the open-source engine (https://github.com/Leret7777/commercial-intelligence-engine) set up, the numbers come from it and are exact.
 
 # Turn unserved positioning into what to build
 
@@ -28,6 +28,10 @@ Positioning the business can't serve is kept, not thrown away. When enough accou
 ## Give back
 
 Each pattern with its size and evidence, and a recommendation for each.
+
+## With the engine (version 2)
+
+`get_gaps` includes positioning the business can't serve (subjects the audience is moving toward that no offer covers) and patterns across the basket (a group of people at companies turning toward one subject).
 
 ## Ground rules
 

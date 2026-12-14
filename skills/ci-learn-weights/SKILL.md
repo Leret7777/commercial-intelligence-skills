@@ -7,7 +7,7 @@ category: Commercial intelligence: Learning
 tags: [commercial-intelligence, learning]
 ---
 
-**Needs the engine:** No. Works in any Claude with the person's own information.
+**Needs the engine:** No, but it is better with it. Without it, work the numbers out yourself, show the working and label them as estimates. With the open-source engine (https://github.com/Leret7777/commercial-intelligence-engine) set up, the numbers come from it and are exact.
 
 # Learn the weights
 
@@ -27,6 +27,10 @@ The weights never settle on a fixed number; they keep shifting as new outcomes c
 ## Give back
 
 The new weights beside the old ones, how many outcomes they rest on, the test result, and whether to switch.
+
+## With the engine (version 2)
+
+`get_learning` returns the learned weights: for each kind of action, the chance it works, how often it is followed and how results compared with what was expected, each change kept as a version. Outreach starts from the business's own record.
 
 ## Ground rules
 

@@ -7,7 +7,7 @@ category: Commercial intelligence: Signals
 tags: [commercial-intelligence, signals]
 ---
 
-**Needs the engine:** No. Works in any Claude with the person's own information.
+**Needs the engine:** No, but it is better with it. Without it, work the numbers out yourself, show the working and label them as estimates. With the open-source engine (https://github.com/Leret7777/commercial-intelligence-engine) set up, the numbers come from it and are exact.
 
 # Resolve signal conflicts
 
@@ -28,6 +28,10 @@ A company pays for sponsorships, but nobody there opens, clicks or replies. Paym
 ## Give back
 
 The conflict, what was ruled out, the most likely reason, and the question or action that settles it.
+
+## With the engine (version 2)
+
+`get_accounts` with `flag` set to `evidence disagrees` returns every account where the evidence conflicts, with what each source says.
 
 ## Ground rules
 

@@ -7,7 +7,7 @@ category: Commercial intelligence: Positioning
 tags: [commercial-intelligence, positioning]
 ---
 
-**Needs the engine:** No. Works in any Claude with the person's own information.
+**Needs the engine:** No, but it is better with it. Without it, work the numbers out yourself, show the working and label them as estimates. With the open-source engine (https://github.com/Leret7777/commercial-intelligence-engine) set up, the numbers come from it and are exact.
 
 # Positioning relevance
 
@@ -30,6 +30,10 @@ The business's positioning (**ci-read-own-positioning**) and each account's (**c
 ## Give back
 
 A table of accounts (relevance, direction, amount), plus the business-level gap in one or two sentences. Then pass the findings to **ci-cost-of-acting-on-positioning** to decide what to do.
+
+## With the engine (version 2)
+
+`get_relevance` returns how much the business's positioning and its audience's overlap, now, before and window by window, read from what each side does, with each subject's share on both sides and which way the audience is moving.
 
 ## Ground rules
 

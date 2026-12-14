@@ -33,9 +33,9 @@ A "no" is evidence. Outreach that didn't land shows what doesn't work for that k
 3. Record why a customer left, in their words (see **ci-handle-leaving-customer**).
 4. Wherever possible, have the outcome logged automatically from the email, CRM or payment system rather than relying on memory.
 
-## With the engine
+## With the engine (version 2)
 
-Save the log as the engine's record file (see `synthetic/data/record.csv` in the engine repo). Accounts marked "interested" or "bought" are counted as prospects or better.
+`record_outcome` records what happened to one of the engine's recommendations, for what the data can't show. Recommendations the data can judge are judged automatically after their check date.
 
 ## Ground rules
 

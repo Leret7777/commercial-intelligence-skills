@@ -7,7 +7,7 @@ category: Commercial intelligence: Action
 tags: [commercial-intelligence, action]
 ---
 
-**Needs the engine:** No. Works in any Claude with the person's own information.
+**Needs the engine:** No, but it is better with it. Without it, work the numbers out yourself, show the working and label them as estimates. With the open-source engine (https://github.com/Leret7777/commercial-intelligence-engine) set up, the numbers come from it and are exact.
 
 # Ask why
 
@@ -35,6 +35,10 @@ A gap sits in a specific place and exists for a reason. Find the reason before a
 ## Give back
 
 Where the gap sits, its size, the reason with evidence, and the action. If two reasons apply, list both in order of size.
+
+## With the engine (version 2)
+
+`get_gaps` returns every gap with its reason (not enough known, hasn't moved, experience falling, evidence disagrees, too few in the basket, demand ahead of delivery, own data missing), what is at stake, the accounts or subjects involved and what to do.
 
 ## Ground rules
 

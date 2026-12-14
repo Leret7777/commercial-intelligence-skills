@@ -15,16 +15,25 @@ An MCP server is a small program that gives AI assistants a set of tools they ca
 
 ## The actions it offers
 
-All read-only. Every call needs the access key, sent as `Authorization: Bearer <key>`.
+Every call needs the access key, sent as `Authorization: Bearer <key>`. Only `submit_actions` and `record_outcome` write, and only to the learning record; nothing changes the business's data.
 
 | Action | What it returns |
 | --- | --- |
+| `get_brain_context` | For your own model to be the brain: the instructions and everything the code worked out (see the skill ci-be-the-brain) |
+| `submit_actions` | Your model's choices, checked, priced against the target and recorded; anything turned down, with the reason |
+| `record_outcome` | Records what happened to a recommendation, where the data can't show it |
+| `get_learning` | The learned weights, recent results, open recommendations, relevance run by run |
 | `run_reality_check` | The full result and a plain message: verdict, gap, route mix, leaving customers, basket by stage |
 | `judge_ambition` | The verdict with the numbers behind it, and the assumptions |
 | `plan_routes` | Every route, the mix from tested routes, what is left, untested routes that could fill it |
-| `data_quality` | What the engine had to fix in the data, and out-of-date stage labels |
+| `get_gaps` | Every gap with its reason, what is at stake and what to do |
+| `get_accounts` | Accounts with their amount, confidence, primed-for labels, positioning and cost; filter by label or flag |
+| `get_account` | One account in full: evidence, positioning, experience, flags, any "no" on record |
+| `get_relevance` | The business's and its audience's positioning, and the relevance between them over time |
+| `get_experience` | Experience in place of churn: score, slow slide or sudden break, cause, revenue at risk |
 | `get_basket` | Accounts, optionally one stage, largest payers first |
-| `get_account` | One account: stage, feeling, what it paid, pause or exit, linked company |
+| `data_quality` | What the engine had to fix in the data, and out-of-date stage labels |
+| `get_usage` | For the owner: calls per tool, per day and per key, never what was asked |
 
 ## Run it
 
@@ -36,7 +45,7 @@ All read-only. Every call needs the access key, sent as `Authorization: Bearer <
 
 1. Add a function to `ci_engine/server.py` with the `@server.tool` decorator. It must call the engine's code; the server never works out numbers itself.
 2. Make the answer carry its evidence, so an agent can explain it to a person.
-3. Keep it read-only. Anything that would change data needs a person's approval.
+3. Keep it read-only unless it only writes to the learning record. Anything that would change the business's data needs a person's approval.
 4. Add a check for it in `tests/check_server.py`, and run `verify.py`.
 5. Update the skills that should now call it for their numbers.
 
