@@ -7,7 +7,7 @@ category: Commercial intelligence: Target and standing
 tags: [commercial-intelligence, target-and-standing]
 ---
 
-**Needs the engine:** No. Works in any Claude with the person's own information.
+**Needs the engine:** No, but it is better with it. Without it, work the numbers out yourself, show the working and label them as estimates. With the open-source engine (https://github.com/Leret7777/commercial-intelligence-engine) set up, the numbers come from it and are exact.
 
 # Cost to deliver
 
@@ -28,6 +28,10 @@ For each offer: hours to deliver one unit, materials, shipping, tools or softwar
 ## Give back
 
 A table: route, price, cost, margin, margin per hour. Then accounts that cost more than they bring, and the total cost of reaching the target.
+
+## With the engine (version 2)
+
+`get_account` returns the hours to win and deliver each account, and money to deliver where the catalogue gives a cost per unit.
 
 ## Ground rules
 

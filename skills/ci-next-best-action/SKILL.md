@@ -34,9 +34,9 @@ Every finding ends as one action, not a score to watch.
 
 Not "churn risk: high", but: "Delivery delays have taken this account's experience from 8 to 3. It is worth £40,000 this year. Fix the shipping schedule first; it takes about two hours to agree with the supplier. Evidence: three late orders since October, replies slowed from hours to days."
 
-## With the engine
+## With the engine (version 2)
 
-For the business as a whole, the engine's message is already a next best action: the verdict, the route mix to start with, and the warnings.
+Use the skill ci-be-the-brain: `get_brain_context` gives your model everything the engine worked out, and `submit_actions` checks and prices its choices against the target.
 
 ## Ground rules
 
