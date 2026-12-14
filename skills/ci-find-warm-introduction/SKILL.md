@@ -7,7 +7,7 @@ category: Commercial intelligence: Action
 tags: [commercial-intelligence, action]
 ---
 
-**Needs the engine:** No. Works in any Claude with the person's own information.
+**Needs the engine:** No, but it is better with it. Without it, work the numbers out yourself, show the working and label them as estimates. With the open-source engine (https://github.com/Leret7777/commercial-intelligence-engine) set up, the numbers come from it and are exact.
 
 # Find a warm introduction
 
@@ -27,6 +27,10 @@ Who they know: close friends, former colleagues, clients, partners, and wider co
 ## Give back
 
 Each target account with its best route (who, how close, why them) and a drafted ask.
+
+## With the engine (version 2)
+
+`get_gaps` includes each warm introduction the engine found: the close tie, the company they are at, and what that company could bring. `get_account` on the company shows who introduces it.
 
 ## Ground rules
 
