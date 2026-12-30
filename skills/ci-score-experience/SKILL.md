@@ -20,7 +20,7 @@ Experience replaces churn as the thing to watch. Churn is what an account's amou
 
 ## The facts, in three groups
 
-1. **Value received:** see **ci-value-received**.
+1. **Value received:** see **ci-value-received** ["Check a customer is getting what they paid for" on Agensi].
 2. **Delivery and service:** late orders, delivery speed, support tickets, problems fixed or left open.
 3. **Relationship:** how often you're in contact, how quickly they reply, the tone of their messages, whether their team and senior sponsor stay in place, and silence. Signs of trouble: replies slowing from within the hour to days, shorter and vaguer answers, language turning formal ("per our agreement"), the sponsor fading out.
 
@@ -28,9 +28,9 @@ Experience replaces churn as the thing to watch. Churn is what an account's amou
 
 1. Gather the facts in each group for the period.
 2. Score each group from 0 to 10, and give the reason in one line.
-3. Combine them into one score. Weight the groups equally until there are enough past outcomes to learn better weights (see **ci-learn-weights**).
+3. Combine them into one score. Weight the groups equally until there are enough past outcomes to learn better weights (see **ci-learn-weights** ["Learn which customer signals really matter" on Agensi]).
 4. Record the facts behind the score, so every drop comes with its cause.
-5. Never use survey scores here; they are feeling (see **ci-feeling-vs-experience**).
+5. Never use survey scores here; they are feeling (see **ci-feeling-vs-experience** ["Spot happy customers who might still leave" on Agensi]).
 
 ## Give back
 

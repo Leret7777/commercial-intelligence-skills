@@ -15,7 +15,7 @@ Works out where the business stands against its target, finds the gap, and gives
 
 ## Ask the person
 
-- Their target sheet. If they don't have one, use **ci-set-target** first.
+- Their target sheet. If they don't have one, use **ci-set-target** ["Turn a revenue goal into a clear target sheet" on Agensi] first.
 - Their sales records for the last 12 months, in any format: who paid, for what, when, how much. Note any customer who has said they are leaving.
 
 ## Steps without the engine
@@ -31,8 +31,8 @@ Do the sums in code if you can, and show the working either way.
    - Take out any recurring customer who has said they are leaving, and say so.
 3. **The gap** = target − expected next year.
 4. **Hours.** Committed hours a year = current recurring clients × hours per unit × 12. Free hours = hours a week × 52 − committed hours.
-5. **Routes.** Use **ci-plan-routes** to build the mix that closes the gap within the free hours.
-6. **Verdict.** Use **ci-judge-ambition**.
+5. **Routes.** Use **ci-plan-routes** ["Compare ways to reach your revenue target" on Agensi] to build the mix that closes the gap within the free hours.
+6. **Verdict.** Use **ci-judge-ambition** ["Is your revenue target too ambitious?" on Agensi].
 
 ## Give back
 
@@ -44,7 +44,7 @@ One message, in this order: target and verdict; what to expect from what they al
 python3 -m ci_engine --data <data folder> --source <mapping file> --json
 ```
 
-Add `--as-of YYYY-MM-DD` when the data is old or a sample. Then use **ci-read-result**. Do not redo the engine's sums.
+Add `--as-of YYYY-MM-DD` when the data is old or a sample. Then use **ci-read-result** ["Explain a revenue check in plain words" on Agensi]. Do not redo the engine's sums.
 
 ## Ground rules
 

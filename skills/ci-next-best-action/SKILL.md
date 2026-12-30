@@ -16,7 +16,7 @@ Every finding ends as one action, not a score to watch.
 ## The shape of an action
 
 - **What is happening**
-- **Why** (the cause, from **ci-ask-why**)
+- **Why** (the cause, from **ci-ask-why** ["Find out why you're short of your revenue target" on Agensi])
 - **What it is worth** against the target
 - **The next step:** specific, with who and when
 - **What it costs:** hours or money

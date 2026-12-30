@@ -32,7 +32,7 @@ Per route: today's price, price needed, units needed at today's price, hours tha
 
 ## Related
 
-**ci-plug-in-market-rates** replaces guessed prices with real ones.
+**ci-plug-in-market-rates** ["Replace guessed prices with real market rates" on Agensi] replaces guessed prices with real ones.
 
 ## Ground rules
 

@@ -18,7 +18,7 @@ tags: [commercial-intelligence, experience]
 
 ## Steps
 
-1. Look at the experience score over time (see **ci-score-experience**) and the latest messages and events.
+1. Look at the experience score over time (see **ci-score-experience** ["Score customer health without surveys" on Agensi]) and the latest messages and events.
 2. **If any break event is present,** label it a sudden break, whatever the trend says.
 3. **If there's no break event and the score has fallen over several periods,** label it a slow slide.
 4. **Respond:**

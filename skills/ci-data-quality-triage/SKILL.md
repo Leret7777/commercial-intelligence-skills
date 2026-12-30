@@ -23,8 +23,8 @@ Finds what is wrong with the data, fixes what is safe to fix, and flags what nee
 | Missing times | Blank event time | Use the arrival time and mark it estimated |
 | Late data | Arrived a day or more after it happened | Keep it, count it |
 | Future-dated events | After today | Leave them out and count them |
-| Unknown event names | Not in the mapping | Flag for **ci-connect-source** |
-| Missing company details | No industry, size or funding | Flag; see **ci-add-data-provider** |
+| Unknown event names | Not in the mapping | Flag for **ci-connect-source** ["Turn a CRM or payments export into clean tables" on Agensi] |
+| Missing company details | No industry, size or funding | Flag; see **ci-add-data-provider** ["Add company data to your accounts" on Agensi] |
 
 ## Give back
 

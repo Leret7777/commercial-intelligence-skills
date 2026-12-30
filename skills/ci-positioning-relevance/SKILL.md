@@ -15,7 +15,7 @@ Puts the business's positioning beside each account's and says how relevant they
 
 ## Needs
 
-The business's positioning (**ci-read-own-positioning**) and each account's (**ci-read-account-positioning**).
+The business's positioning (**ci-read-own-positioning** ["See where your business is really heading" on Agensi]) and each account's (**ci-read-account-positioning** ["Work out what a company will buy next" on Agensi]).
 
 ## Steps
 
@@ -29,7 +29,7 @@ The business's positioning (**ci-read-own-positioning**) and each account's (**c
 
 ## Give back
 
-A table of accounts (relevance, direction, amount), plus the business-level gap in one or two sentences. Then pass the findings to **ci-cost-of-acting-on-positioning** to decide what to do.
+A table of accounts (relevance, direction, amount), plus the business-level gap in one or two sentences. Then pass the findings to **ci-cost-of-acting-on-positioning** ["Weigh up acting on a market shift" on Agensi] to decide what to do.
 
 ## With the engine (version 2)
 
