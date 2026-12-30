@@ -12,7 +12,7 @@ a particular vendor or tool.
 
 There are two sets:
 
-1. **Commercial intelligence engine skills (42).** They start from the revenue
+1. **Commercial intelligence engine skills (40).** They start from the revenue
    target and work back: where the business stands, how its customers and the
    business itself are positioning, what that means for the number, and the next
    action. Built on the open-source commercial intelligence engine: https://github.com/Leret7777/commercial-intelligence-engine
@@ -21,12 +21,10 @@ There are two sets:
 
 ## Do I need the engine?
 
-- **40 of the engine skills work without it.** Add the skill, give your agent your
+- **No. All 40 engine skills work without it.** Add the skill, give your agent your
   own information (a spreadsheet, a target, a website), and it follows the method.
   27 of these are better with the engine: without it the numbers are estimates,
   with it they are exact.
-- **2 need the engine**, because they are about running it. Each says so
-  at the top and links to the engine repo.
 - The commercial analyst skills don't use the engine.
 
 ## Why it exists
@@ -84,7 +82,6 @@ Every engine skill follows the same ground rules:
 | [`ci-hot-or-cold-data`](skills/ci-hot-or-cold-data/SKILL.md) | Use when deciding how much cleaning a data source needs: raw data straight from a platform (hot) or cleaned data from a warehouse (cold). | No |
 | [`ci-data-quality-triage`](skills/ci-data-quality-triage/SKILL.md) | Use when a dataset needs checking before it drives any decision: duplicates, out-of-date labels, missing fields, mixed formats, late or missing times. | No, better with it |
 | [`ci-add-data-provider`](skills/ci-add-data-provider/SKILL.md) | Use when outside data about companies (funding, hiring, size, filings, news) would fill gaps in what the business knows about its accounts. | No |
-| [`ci-keep-converters-working`](skills/ci-keep-converters-working/SKILL.md) | Use when running the commercial intelligence engine on a schedule, to catch a data source that has broken or changed before it skews the results. | Yes |
 | **3. Basket and evidence** | | |
 | [`ci-build-basket`](skills/ci-build-basket/SKILL.md) | Use when sorting every account a business touches into a stage, from not yet reached to former customer, based on behaviour rather than labels. | No, better with it |
 | [`ci-link-accounts`](skills/ci-link-accounts/SKILL.md) | Use when accounts are connected: a person who works at a company, an agent acting for one, and when telling who decides a purchase from who influences it. | No, better with it |
@@ -120,7 +117,6 @@ Every engine skill follows the same ground rules:
 | **9. Learning** | | |
 | [`ci-record-outcome`](skills/ci-record-outcome/SKILL.md) | Use after every commercial action (outreach, an offer, a follow-up) to log what was done and what happened, including no reply, so later decisions learn from it. | No, better with it |
 | [`ci-learn-weights`](skills/ci-learn-weights/SKILL.md) | Use once enough outcomes are recorded, to learn how much each signal really counts (for example how often slowing replies came before a customer left) and update the weights safely. | No, better with it |
-| [`ci-pool-learnings`](skills/ci-pool-learnings/SKILL.md) | Use when running the hosted commercial intelligence engine for several clients, to combine what is learned across them into anonymous weights and benchmarks without holding anyone's raw data. | Yes |
 | [`ci-plug-in-market-rates`](skills/ci-plug-in-market-rates/SKILL.md) | Use when prices in a plan are guesses, to replace them with real market rates for each offer or route and see how the plan changes. | No |
 
 ## Commercial analyst skills
