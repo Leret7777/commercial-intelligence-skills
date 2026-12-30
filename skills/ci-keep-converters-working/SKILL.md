@@ -23,7 +23,7 @@ Platforms change their exports without warning. When that happens a converter br
    - the number of accounts or events drops sharply.
 3. Find the cause: look at a sample of the new export and compare its columns and event names with the mapping file.
 4. Fix the mapping file (see **ci-connect-source**) and run again.
-5. Turn the break into a test: add a planted case to the synthetic data that reproduces it (see **ci-synthetic-scenario**), so `verify.py` catches it next time.
+5. Turn the break into a test: add a planted case to the synthetic data that reproduces it, so `verify.py` catches it next time.
 
 ## Give back
 
