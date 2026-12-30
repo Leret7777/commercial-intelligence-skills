@@ -30,7 +30,7 @@ A "no" is evidence. Outreach that didn't land shows what doesn't work for that k
 
 1. Log the action the moment it is taken.
 2. Update the outcome when there is one. After two weeks with nothing, mark it "no reply".
-3. Record why a customer left, in their words (see **ci-handle-leaving-customer**).
+3. Record why a customer left, in their words (see **ci-handle-leaving-customer** ["Respond to a customer who is leaving" on Agensi]).
 4. Wherever possible, have the outcome logged automatically from the email, CRM or payment system rather than relying on memory.
 
 ## With the engine (version 2)

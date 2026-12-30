@@ -27,7 +27,7 @@ Where the data comes from, how they get it (export, API, warehouse table), how o
 1. Classify the source as hot or cold.
 2. **For hot data, check for:** mixed amount formats, missing times, events arriving days late, the same person twice, platform event names that need mapping, columns that have changed recently.
 3. **For cold data, check:** how fresh it is, what cleaning was already done, whether any rows were filtered out that matter (for example cancelled customers removed).
-4. Recommend: the cleaning it needs, how often to refresh it, and whether it needs a converter (see **ci-connect-source**).
+4. Recommend: the cleaning it needs, how often to refresh it, and whether it needs a converter (see **ci-connect-source** ["Turn a CRM or payments export into clean tables" on Agensi]).
 
 ## Give back
 

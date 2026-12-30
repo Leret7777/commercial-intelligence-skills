@@ -15,7 +15,7 @@ An average across all accounts hides a few large ones going wrong. In a business
 
 ## Steps
 
-1. For each account, take its amount and its chance of being lost. Use experience (see **ci-score-experience**) and slide or break (see **ci-slide-or-break**); write the chance as low, medium or high, or a rough percentage if past outcomes support one.
+1. For each account, take its amount and its chance of being lost. Use experience (see **ci-score-experience** ["Score customer health without surveys" on Agensi]) and slide or break (see **ci-slide-or-break** ["Is this customer slipping or about to leave?" on Agensi]); write the chance as low, medium or high, or a rough percentage if past outcomes support one.
 2. **Revenue at risk** = amount × chance of losing it.
 3. Show each account's share of the target.
 4. Rank by revenue at risk, largest first.

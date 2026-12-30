@@ -23,7 +23,7 @@ A signal engine is one small, independent watcher. It reads the target, looks at
 2. **Write its question** in the form above.
 3. **List its inputs:** which events or facts it reads, and which stages it applies to.
 4. **Write its rule:** what counts as a signal, over what time window, and what amount and confidence it supports.
-5. **Define what it writes** for each account: the fact, the amount it supports, confidence, source and date. It never adds to another engine's amount (see **ci-evidence-rules**).
+5. **Define what it writes** for each account: the fact, the amount it supports, confidence, source and date. It never adds to another engine's amount (see **ci-evidence-rules** ["Value an account without double counting" on Agensi]).
 6. **Test it** on a case where the right answer is known.
 
 ## Give back

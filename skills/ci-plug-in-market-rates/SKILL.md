@@ -23,7 +23,7 @@ Published rate cards, what peers charge, marketplaces and platforms that show pr
 2. For each, find at least two sources and record each with its date.
 3. Write the rate as a range: low, typical, high.
 4. Replace the guess with the typical rate, keeping the range alongside it.
-5. Re-run the plan (see **ci-plan-routes** and **ci-price-to-target**) and show what changed.
+5. Re-run the plan (see **ci-plan-routes** ["Compare ways to reach your revenue target" on Agensi] and **ci-price-to-target** ["Work out what to charge to hit your target" on Agensi]) and show what changed.
 
 ## Give back
 

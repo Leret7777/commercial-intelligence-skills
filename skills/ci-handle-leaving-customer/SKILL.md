@@ -20,14 +20,14 @@ tags: [commercial-intelligence, experience]
 
 1. **Never buy a customer back with price.** Discounting to save them teaches customers that threatening to leave gets a better deal. A favourable price goes to the customers who stay, to turn everyday users into power users and partners.
 2. **If the cause is fixable** (a delivery failure, a billing mistake), fix it. That is cheaper than losing the account.
-3. **Flag large accounts early,** before they reach this point (see **ci-rank-concentrated-risk**).
-4. **Record the reason they gave.** A leaving customer's reason is evidence (see **ci-record-outcome**).
+3. **Flag large accounts early,** before they reach this point (see **ci-rank-concentrated-risk** ["Rank at-risk customers by revenue at stake" on Agensi]).
+4. **Record the reason they gave.** A leaving customer's reason is evidence (see **ci-record-outcome** ["Log sales outreach results, including no replies" on Agensi]).
 5. **Move them to the former customer stage.** They stay in the basket; some come back when their situation or the offer changes.
 
 ## Steps
 
-1. Decide pause or exit from their engagement since cancelling (see **ci-value-received**).
-2. Find the cause: their reason, the experience facts, and any change in situation (see **ci-spot-situation-change**).
+1. Decide pause or exit from their engagement since cancelling (see **ci-value-received** ["Check a customer is getting what they paid for" on Agensi]).
+2. Find the cause: their reason, the experience facts, and any change in situation (see **ci-spot-situation-change** ["Spot when a customer's needs have changed" on Agensi]).
 3. Respond. Pause: keep the value coming and expect them back. Exit with a fixable cause: fix it and tell them. Exit without one: thank them, record the reason, and leave the door open.
 
 ## Give back

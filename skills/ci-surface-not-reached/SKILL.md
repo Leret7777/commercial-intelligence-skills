@@ -16,9 +16,9 @@ Selling starts at the audience. This finds accounts that fit but have never seen
 ## Steps
 
 1. **Describe the best accounts.** From the basket, take the customers with the highest amounts and value received. Note what they share: industry, size, funding stage, hiring, location, the topics they engage with.
-2. **Find lookalikes** with that description, from public and licensed sources (see **ci-add-data-provider**), or from a target list the person already has.
+2. **Find lookalikes** with that description, from public and licensed sources (see **ci-add-data-provider** ["Add company data to your accounts" on Agensi]), or from a target list the person already has.
 3. **Add them to the basket** at the not yet reached stage, recording that they came from a target list.
-4. **Check for a warm route first** (see **ci-find-warm-introduction**).
+4. **Check for a warm route first** (see **ci-find-warm-introduction** ["Find a warm introduction to a company" on Agensi]).
 5. **Plan how to reach them:** content aimed at their topics, direct outreach, collaborations, events, partners they already use.
 6. **Measure attention, not sales.** The goal at this stage is a follow, a subscribe, a reply.
 

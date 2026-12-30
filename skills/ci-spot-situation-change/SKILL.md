@@ -22,7 +22,7 @@ New funding, a new site or office, moving country or city, entering a new market
 1. Look for these signs in the account's events and public news.
 2. Describe the new situation in one sentence.
 3. Work out what they will need in it, and whether the business offers it.
-4. If it does: the offer to make, and when. If it doesn't: note it for **ci-unserved-positioning-to-build**.
+4. If it does: the offer to make, and when. If it doesn't: note it for **ci-unserved-positioning-to-build** ["Decide what to build from customer demand" on Agensi].
 5. Re-read any recent pause or cancellation in this light; it may be a situation change rather than an exit.
 
 ## Give back

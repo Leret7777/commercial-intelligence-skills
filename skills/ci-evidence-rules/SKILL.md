@@ -17,7 +17,7 @@ How evidence about an account is combined. Follow these whenever an account has 
 
 1. **Evidence explains an amount; it never adds to it.** If usage and payments both point to £5,000, the account is worth £5,000 with two reasons, not £10,000.
 2. **Agreeing evidence raises confidence, not the amount.** Use three levels: low (one piece of evidence), medium (two independent pieces that agree), high (three or more that agree).
-3. **Disagreeing evidence is a flag.** If usage says £5,000 and payments say £1,000, don't average them. Flag the conflict and work out why (see **ci-resolve-signal-conflicts**).
+3. **Disagreeing evidence is a flag.** If usage says £5,000 and payments say £1,000, don't average them. Flag the conflict and work out why (see **ci-resolve-signal-conflicts** ["Find out why customer data disagrees" on Agensi]).
 4. **Different sales do add up.** A renewal of what they already buy and a new product they don't have yet are two separate amounts.
 5. **The amount is what they could realistically contribute this year,** not what they might spend one day.
 6. **Every piece of evidence carries its source and date,** so the amount can explain itself.

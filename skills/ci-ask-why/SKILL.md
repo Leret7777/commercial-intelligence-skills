@@ -20,10 +20,10 @@ A gap sits in a specific place and exists for a reason. Find the reason before a
 | Not enough is known about an account | Go and get the information |
 | An account hasn't moved in months | Find out why before pushing harder |
 | Experience is falling | Fix the cause, if the fix is worth its cost |
-| The signals about an account disagree | Resolve the conflict (**ci-resolve-signal-conflicts**) |
-| Too few accounts in the basket | Bring more in, and say from where (**ci-surface-not-reached**) |
-| Positioning is drifting apart | Weigh acting on it (**ci-cost-of-acting-on-positioning**) |
-| Demand is ahead of delivery | Use the delivery options (**ci-delivery-options**) |
+| The signals about an account disagree | Resolve the conflict (**ci-resolve-signal-conflicts** ["Find out why customer data disagrees" on Agensi]) |
+| Too few accounts in the basket | Bring more in, and say from where (**ci-surface-not-reached** ["Find new companies like your best customers" on Agensi]) |
+| Positioning is drifting apart | Weigh acting on it (**ci-cost-of-acting-on-positioning** ["Weigh up acting on a market shift" on Agensi]) |
+| Demand is ahead of delivery | Use the delivery options (**ci-delivery-options** ["Find ways to meet demand you can't supply yet" on Agensi]) |
 | The business's own data is missing, such as factory capacity | Flag it and ask for it |
 
 ## Steps

@@ -27,7 +27,7 @@ What one unit is and what it sells for; how many they can make or deliver a mont
 
 ## Give back
 
-Units needed a month, capacity a month, the first month demand outruns supply, the shortfall, and whether delivery or sales is the real limit. Then use **ci-delivery-options**.
+Units needed a month, capacity a month, the first month demand outruns supply, the shortfall, and whether delivery or sales is the real limit. Then use **ci-delivery-options** ["Find ways to meet demand you can't supply yet" on Agensi].
 
 ## Ground rules
 

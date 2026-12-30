@@ -28,7 +28,7 @@ Puts every account the business touches into one basket, each at a stage worked 
 1. Apply the stage rules to every account from its events. Ignore the business's own stage labels for this, and report each label that disagrees as stale.
 2. **Former customers: pause or exit.** If they kept engaging (four or more interactions within 60 days of cancelling), it's a pause. Otherwise it's an exit.
 3. **Feeling:** read what they wrote. Mostly positive, mostly negative, mixed, or unknown.
-4. **Linked accounts:** see **ci-link-accounts**.
+4. **Linked accounts:** see **ci-link-accounts** ["Link contacts to companies and find who decides" on Agensi].
 
 ## Give back
 

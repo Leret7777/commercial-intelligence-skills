@@ -19,7 +19,7 @@ Positioning the business can't serve is kept, not thrown away. When enough accou
 2. Group them into patterns by what they need.
 3. **Size each pattern:** number of accounts, their total amounts, how sure we are.
 4. **Recommend for each pattern that is big enough** (for example a dozen or more accounts, or a meaningful share of the target): build it, partner with someone who offers it, or deliberately leave it.
-5. Pass the strongest pattern to **ci-cost-of-acting-on-positioning** to weigh the cost.
+5. Pass the strongest pattern to **ci-cost-of-acting-on-positioning** ["Weigh up acting on a market shift" on Agensi] to weigh the cost.
 
 ## Example
 

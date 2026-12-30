@@ -22,7 +22,7 @@ Who they know: close friends, former colleagues, clients, partners, and wider co
 1. For each target account, look for anyone the business knows who works there, used to work there, or knows someone who does.
 2. **Rank the routes:** close ties first, then wider connections, then two steps away (someone who knows someone).
 3. For the best route, draft a short ask the business can send: who they want to meet, why it's relevant to that person, and one clear request.
-4. Record the ask and its outcome (see **ci-record-outcome**).
+4. Record the ask and its outcome (see **ci-record-outcome** ["Log sales outreach results, including no replies" on Agensi]).
 
 ## Give back
 

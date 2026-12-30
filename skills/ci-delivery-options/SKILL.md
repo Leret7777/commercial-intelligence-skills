@@ -26,7 +26,7 @@ For services and creators: packaging work so it takes fewer hours, raising the p
 
 ## Steps
 
-1. Start from the shortfall found by **ci-check-delivery**.
+1. Start from the shortfall found by **ci-check-delivery** ["Check you can deliver what you plan to sell" on Agensi].
 2. For each option that applies: how much of the shortfall it covers, what it costs, how long it takes, and the risk.
 3. Combine options until the shortfall is covered, cheapest and fastest first.
 
