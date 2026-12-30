@@ -36,7 +36,7 @@ Not "churn risk: high", but: "Delivery delays have taken this account's experien
 
 ## With the engine (version 2)
 
-Use the skill ci-be-the-brain: `get_brain_context` gives your model everything the engine worked out, and `submit_actions` checks and prices its choices against the target.
+`get_brain_context` gives your model everything the engine worked out, and `submit_actions` checks and prices its choices against the target.
 
 ## Ground rules
 

@@ -12,7 +12,7 @@ a particular vendor or tool.
 
 There are two sets:
 
-1. **Commercial intelligence engine skills (50).** They start from the revenue
+1. **Commercial intelligence engine skills (42).** They start from the revenue
    target and work back: where the business stands, how its customers and the
    business itself are positioning, what that means for the number, and the next
    action. Built on the open-source commercial intelligence engine: https://github.com/Leret7777/commercial-intelligence-engine
@@ -21,11 +21,11 @@ There are two sets:
 
 ## Do I need the engine?
 
-- **43 of the engine skills work without it.** Add the skill, give your agent your
+- **40 of the engine skills work without it.** Add the skill, give your agent your
   own information (a spreadsheet, a target, a website), and it follows the method.
-  28 of these are better with the engine: without it the numbers are estimates,
+  27 of these are better with the engine: without it the numbers are estimates,
   with it they are exact.
-- **7 need the engine**, because they are about running or building it. Each says so
+- **2 need the engine**, because they are about running it. Each says so
   at the top and links to the engine repo.
 - The commercial analyst skills don't use the engine.
 
@@ -122,16 +122,6 @@ Every engine skill follows the same ground rules:
 | [`ci-learn-weights`](skills/ci-learn-weights/SKILL.md) | Use once enough outcomes are recorded, to learn how much each signal really counts (for example how often slowing replies came before a customer left) and update the weights safely. | No, better with it |
 | [`ci-pool-learnings`](skills/ci-pool-learnings/SKILL.md) | Use when running the hosted commercial intelligence engine for several clients, to combine what is learned across them into anonymous weights and benchmarks without holding anyone's raw data. | Yes |
 | [`ci-plug-in-market-rates`](skills/ci-plug-in-market-rates/SKILL.md) | Use when prices in a plan are guesses, to replace them with real market rates for each offer or route and see how the plan changes. | No |
-| **10. Running and building the engine** | | |
-| [`ci-check-code-change`](skills/ci-check-code-change/SKILL.md) | Use before accepting any change to the commercial intelligence engine's code, to make sure nothing that used to work has broken. | Yes |
-| [`ci-synthetic-scenario`](skills/ci-synthetic-scenario/SKILL.md) | Use when a new situation needs testing in the commercial intelligence engine: add it to the synthetic data as a planted case with a known right answer. | Yes |
-| [`ci-deploy-on-gcp`](skills/ci-deploy-on-gcp/SKILL.md) | Use when putting the commercial intelligence engine on Google Cloud as a scheduled job that reads data from a private bucket and emails the result, or when updating that deployment. | Yes |
-| [`ci-expose-through-mcp`](skills/ci-expose-through-mcp/SKILL.md) | Use when running the commercial intelligence engine as an MCP server agents can call, connecting an agent to it, or adding a new action to it. | Yes |
-| [`ci-be-the-brain`](skills/ci-be-the-brain/SKILL.md) | Use when your own model should decide the commercial intelligence engine's actions: read what the engine worked out, choose what to do next against the revenue target, hand the choices back to be checked and priced, and record what happened. | Yes |
-| **11. Selling the engine** | | |
-| [`ci-demo-or-link`](skills/ci-demo-or-link/SKILL.md) | Use when deciding, from how people engage with your content, who should get a personal demo of the commercial intelligence engine and who should just get the free GitHub link. | No |
-| [`ci-two-path-offer`](skills/ci-two-path-offer/SKILL.md) | Use in a sales conversation about the commercial intelligence engine, to offer two paths instead of fixed tiers: done for you at a named price, or do it yourself. | No |
-| [`ci-design-partner-check`](skills/ci-design-partner-check/SKILL.md) | Use when offering a business owner a free reality check on their real numbers, in exchange for feedback, a case study and introductions, to test the engine and win a first client. | No, better with it |
 
 ## Commercial analyst skills
 
